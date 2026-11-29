@@ -1,9 +1,11 @@
 # 🌍 ভ্রমণ.কম (bhromondotcom)
 
+> **Showcase-only repo:** this repository contains only this README and screenshots (`desktopview.jpeg`, `mobileview.jpeg`) — no source code. The full source code lives in [diu-shpranto/bhromondotcom](https://github.com/diu-shpranto/bhromondotcom).
+
 ![React](https://img.shields.io/badge/React-18-blue?logo=react)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3-38BDF8?logo=tailwindcss)
 ![Framer Motion](https://img.shields.io/badge/Framer-Motion-purple)
-![Netlify](https://img.shields.io/badge/Deployed-Netlify-00C7B7?logo=netlify)
+![Vercel](https://img.shields.io/badge/Deployed-Vercel-black?logo=vercel)
 ![Status](https://img.shields.io/badge/Status-Live-success)
 
 ---
@@ -12,6 +14,8 @@
 
 🔗 **Visit Now:**  
 (https://bhromondotcom.vercel.app/)
+
+There is nothing to run from this repo — see the live site above, or the source repo [diu-shpranto/bhromondotcom](https://github.com/diu-shpranto/bhromondotcom) for the code.
 
 ---
 
@@ -62,5 +66,5 @@
 | Framer Motion | Animation |
 | React Router DOM | Routing |
 | Heroicons | Icons |
-| Netlify | Deployment |
-| GitHub | Version Control
+| Vercel | Deployment |
+| GitHub | Version Control |
