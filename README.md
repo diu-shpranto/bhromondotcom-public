@@ -1,6 +1,6 @@
 # 🌍 ভ্রমণ.কম (bhromondotcom)
 
-> **Showcase-only repo:** this repository contains only this README and screenshots (`desktopview.jpeg`, `mobileview.jpeg`) — no source code. The source code is private.
+> **Showcase-only repo:** this repository contains only this README and screenshots (`desktopview-v2.jpeg`, `mobileview-v2.jpeg`) — no source code. The source code is private.
 
 ![React](https://img.shields.io/badge/React-18-blue?logo=react)
 ![TailwindCSS](https://img.shields.io/badge/TailwindCSS-3-38BDF8?logo=tailwindcss)
@@ -22,13 +22,13 @@ There is nothing to run from this repo — see the live site above.
 
 ### 💻 Desktop View
 
-![Desktop Preview](desktopview.jpeg)
+![Desktop Preview](desktopview-v2.jpeg)
 
 ---
 
 ### 📱 Mobile View
 
-![Mobile Preview](mobileview.jpeg)
+![Mobile Preview](mobileview-v2.jpeg)
 
 ---
 
